@@ -1,0 +1,59 @@
+.telaCriar {
+    height: 90dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formCriar {
+    width: 80dvh;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    border-radius: 1rem;
+    gap: .5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1)
+}
+
+.formCriar input {
+    font-size: 1.5rem;
+    padding: .5rem;
+    border-radius: .3rem;
+    border: 1px solid grey;
+}
+
+.formCriar button {
+    font-size: 1.5rem;
+    padding: 1rem 5rem 1rem 5rem; 
+    width: fit-content;
+    background-color: rgb(60, 223, 120);
+    border: none;
+    border-radius: 50rem;
+    margin: .5rem auto;
+}
+
+.formCriar button:hover {
+    cursor: pointer;
+    background-color: rgb(40, 203, 100);
+    transform: scale(1.05);
+    transition: all .1s ease-in-out;
+}
+
+.btnX {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 3rem;
+    font-weight: bold;
+    z-index: 1001;
+}
+
+.btnX:hover {
+    color: #444;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all .1s ease-in-out;
+}

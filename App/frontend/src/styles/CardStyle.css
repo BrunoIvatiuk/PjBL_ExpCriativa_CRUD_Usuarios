@@ -1,0 +1,36 @@
+.containerCard {
+    font-size: 1.2rem;
+    background-color: rgb(192, 225, 228);
+    box-shadow: 0 1px 2px 0 grey;
+    padding: 2rem;
+    margin: 10px;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.IconeBtn {
+    width: 1.5rem;
+    height: 1.5rem;
+    vertical-align: middle;
+}
+
+.btnCard {
+    background-color: white;
+    border: 1px solid grey;
+    border-radius: .5rem;
+    padding: .3rem .6rem;
+}
+
+.btnCard:hover {
+    background-color: #eee;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all .1s ease-in-out;
+}
+
+.btnsCard {
+    display: flex;
+    gap: .5rem;
+}

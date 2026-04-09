@@ -1,0 +1,39 @@
+.containerDetalhes{
+    font-size: 1.5rem;
+    position: relative;
+    background: white;
+    width: 90dvw;
+    height: 90dvh;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.informacoesDetalhes {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+    border-radius: 2rem;
+}
+
+.btnX {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 3rem;
+    font-weight: bold;
+    z-index: 1001;
+}
+
+.btnX:hover {
+    color: #444;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all .1s ease-in-out;
+}

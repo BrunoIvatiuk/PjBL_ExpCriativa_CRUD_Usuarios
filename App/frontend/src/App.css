@@ -1,0 +1,52 @@
+.container {
+  width: 100dvw;
+  max-height: 99dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.container h1 {
+  text-align: center;
+  padding: 2rem 3rem 1rem 3rem;
+}
+
+.btnCriar {
+  width: fit-content;
+  font-size: 1.1rem;
+  padding: 0 1.5rem;
+  border: none;
+  border-radius: 5rem;
+  background-color: rgb(60, 223, 120);
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .2rem;
+}
+
+.btnCriar img {
+  width: 1.7rem;
+  height: 1.7rem;
+  vertical-align: middle;
+}
+
+.btnCriar:hover {
+  cursor: pointer;
+  background-color: rgb(40, 203, 100);
+  transform: scale(1.05);
+  transition: all .2s ease-in-out;
+}
+
+.barra {
+  padding: 0 1rem .5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.containerListaUsuarios {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+    border-radius: 0 0 1rem 1rem;
+}
